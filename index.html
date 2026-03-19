@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>FOCUSLY</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(45deg, black, #333);
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    color: #ccc;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+.producto {
+    width: 300px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #1c1c1c;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 80%;
+    box-shadow: 0px 0px 15px black;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    border-bottom: 1px solid #333;
+}
+
+select, button {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: #1f5ee6;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #db1313;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: black;
+    margin-top: 20px;
+}
+.boton-reporte {
+    background: white;
+    color: black;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 0px 10px black;
+}
+
+.boton-reporte:hover {
+    background: #ddd;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" class="logo">
+
+    <h1>FOCUSLY</h1>
+    <p>El escritorio inteligente que revoluciona tu espacio</p>
+</header>
+
+<section>
+
+<div class="card">
+    <h2>¿Qué es?</h2>
+    <p>FOCUSLY es un escritorio inteligente diseñado para mejorar tu comodidad, salud y productividad con tecnología integrada.</p>
+
+    <img src="escritorio.jpg" class="producto">
+</div>
+
+<div class="card">
+    <h2>Características</h2>
+    <ul>
+        <li>Altura ajustable automática</li>
+        <li>Cargador inalámbrico</li>
+        <li>Puertos USB integrados</li>
+        <li>Iluminación LED</li>
+        <li>Sensor de postura inteligente</li>
+        <li>Bocinas Bluetooth</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Personaliza tu Smart Desk</h2>
+
+    <p>Color del escritorio:</p>
+    <select>
+        <option>Negro</option>
+        <option>Blanco</option>
+        <option>Madera</option>
+    </select>
+
+    <p>Tipo de iluminación:</p>
+    <select>
+        <option>LED Blanca</option>
+        <option>LED RGB</option>
+    </select>
+
+    <p>Extras:</p>
+    <select>
+        <option>Con bocinas</option>
+        <option>Sin bocinas</option>
+    </select>
+
+    <br>
+
+    <button onclick="alert('Producto personalizado agregado 😎')">
+        Personalizar
+    </button>
+
+</div>
+<a href="reporte.pdf" target="_blank">
+    <button>DESCARGAR REPORTE 📄</button>
+</a>
+</section>
+
+<footer>
+    <p>Proyecto escolar | FOCUSLY</p>
+</footer>
+
+</body>
+</html>
+
